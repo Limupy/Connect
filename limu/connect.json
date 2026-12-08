@@ -5,9 +5,9 @@
   "connected": true,
   "server_running": true,
   "address": "d-op4dqulbd3h-1.steam",
-  "generated_at": "2026-12-08T16:35:39.826Z",
-  "updated_at": "2026-12-08T16:35:39.826Z",
-  "last_seen": "2026-12-08T16:35:39.826Z",
+  "generated_at": "2026-12-08T16:40:59.080Z",
+  "updated_at": "2026-12-08T16:40:59.080Z",
+  "last_seen": "2026-12-08T16:40:59.080Z",
   "minecraft_version": "1.21.1",
   "build": "PIZDA",
   "message": "Ubuntu VM Limu server online; Minecraft listener and e4steam address are ready"
